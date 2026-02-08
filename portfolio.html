@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Personal Portfolio</title>   
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+    <header>
+        <nav>
+            
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="skills.html"><i class="fas fa-code"></i> Skills</a></li>
+                <li><a href="portfolio.html"><i class="fas fa-briefcase"></i> Portfolio</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="theme-switcher">
+                <input type="checkbox" id="theme-toggle">
+                <label for="theme-toggle" class="theme-toggle-label">
+                    <img src="assets/sun.svg" alt="Sun" class="sun">
+                    <img src="assets/moon.svg" alt="Moon" class="moon">
+                </label>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="portfolio">
+            <div class="container">
+                <h2>Portfolio</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-id="1" data-project-url="https://github.com/zalfamulki/ProjectAbsensi.git">
+                        <img src="assets/Project 1.png" alt="Project 1">
+                        <h3>Project 1 Sistem Absensi Berbasis Web</h3>
+                        <p>Project Mata Kuliah RPL dengan judul sistem absensi berbasis web.</p>
+                    </div>
+                    <div class="portfolio-item" data-id="2" data-project-url="https://github.com/Revou-Coding-Camp/codingcamp-21-jul-25-zalfamulki.git">
+                        <img src="assets/Project 2.png" alt="Project 2">
+                        <h3>Project 2 Sistem To Do List</h3>
+                        <p>Project ini dibuat untuk memenuhi task/tugas pada Coding Camp revou.</p>
+                    </div>
+                    <div class="portfolio-item" data-id="3" data-project-url="https://github.com/zalfamulki/rundown.git">
+                        <img src="assets/Project 3.png" alt="Project 3">
+                        <h3>Project 3 Rundown Acara</h3>
+                        <p>Project Rundown Acara ini dibuat sebagai apresiasi dan surprise terhadap relationship yang telah terjalin selama ini.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolioModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <img id="modal-img" src="" alt="Project">
+                <div class="modal-info">
+                    <h2 id="modal-title">Project Title</h2>
+                    <p id="modal-description">Detailed project description goes here.</p>
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <h4><i class="fas fa-tools"></i> Technologies Used</h4>
+                            <p id="modal-tech">HTML, CSS, JavaScript</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4><i class="fas fa-link"></i> Links</h4>
+                            <p>
+                                <a href="#"
+                                    id="modal-link"
+                                    target="_blank"
+                                    class="project-link">
+                                    <i class="fas fa-external-link-alt"></i> View Project
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+          <p>&copy; 2026 Zalfa Malikul Mulqi.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
